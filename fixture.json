@@ -1,0 +1,34 @@
+{
+  "title": "安全连锁校验的停止状态分层",
+  "cases": [
+    {
+      "id": "reference",
+      "input": {
+        "code": "X",
+        "class": "hard",
+        "rechecks": [
+          "next"
+        ],
+        "threshold": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "input": {
+        "code": "X",
+        "class": "soft",
+        "rechecks": [
+          "next"
+        ],
+        "threshold": [
+          2,
+          3
+        ]
+      }
+    }
+  ],
+  "exercise": "相同返回码在不同层级可代表许可复查或强制停止"
+}
